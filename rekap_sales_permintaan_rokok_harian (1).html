@@ -117,54 +117,6 @@
     ====================================================================== -->
     <main id="view-rekap" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 space-y-6">
 
-        <!-- Ringkasan Cepat 4 Kartu di Atas Tabel -->
-        <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
-            <div class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200 shadow-sm">
-                <div class="flex items-center justify-between">
-                    <span class="text-xs sm:text-sm font-medium text-slate-500">Total Bungkus</span>
-                    <span class="p-2 rounded-lg bg-emerald-50 text-emerald-600"><i data-lucide="box" class="w-4 h-4"></i></span>
-                </div>
-                <div class="mt-2 flex items-baseline gap-1.5">
-                    <span id="quick-total-bungkus" class="text-xl sm:text-2xl font-extrabold font-mono-num text-emerald-600">0</span>
-                    <span class="text-xs text-slate-400">Bks</span>
-                </div>
-            </div>
-
-            <div class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200 shadow-sm">
-                <div class="flex items-center justify-between">
-                    <span class="text-xs sm:text-sm font-medium text-slate-500">Total Bal</span>
-                    <span class="p-2 rounded-lg bg-amber-50 text-amber-600"><i data-lucide="layers" class="w-4 h-4"></i></span>
-                </div>
-                <div class="mt-2 flex items-baseline gap-1.5">
-                    <span id="quick-total-bal" class="text-xl sm:text-2xl font-extrabold font-mono-num text-amber-600">0</span>
-                    <span class="text-xs text-slate-400">Bal</span>
-                </div>
-            </div>
-
-            <div class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200 shadow-sm">
-                <div class="flex items-center justify-between">
-                    <span class="text-xs sm:text-sm font-medium text-slate-500">Total Karton</span>
-                    <span class="p-2 rounded-lg bg-purple-50 text-purple-600"><i data-lucide="package" class="w-4 h-4"></i></span>
-                </div>
-                <div class="mt-2 flex items-baseline gap-1.5">
-                    <span id="quick-total-karton" class="text-xl sm:text-2xl font-extrabold font-mono-num text-purple-600">0</span>
-                    <span class="text-xs text-slate-400">Ktn</span>
-                </div>
-            </div>
-
-            <div class="bg-slate-900 text-white rounded-2xl p-4 sm:p-5 border border-slate-800 shadow-sm">
-                <div class="flex items-center justify-between">
-                    <span class="text-xs sm:text-sm font-medium text-slate-300">Total Permintaan & Nilai</span>
-                    <span class="p-2 rounded-lg bg-amber-500/20 text-amber-400"><i data-lucide="coins" class="w-4 h-4"></i></span>
-                </div>
-                <div class="mt-2 flex items-baseline gap-2">
-                    <span id="quick-total-permintaan" class="text-xl sm:text-2xl font-extrabold font-mono-num text-amber-400">0</span>
-                    <span class="text-xs text-slate-400">Item</span>
-                </div>
-                <div id="quick-total-rupiah" class="text-xs font-mono-num text-emerald-400 font-semibold mt-0.5 truncate">Rp 0</div>
-            </div>
-        </div>
-
         <!-- Action & Filter Toolbar -->
         <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-4 sm:p-5 space-y-4">
             <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
@@ -238,24 +190,6 @@
                                     <span>Pilihan Rokok (Per Bungkus)</span>
                                 </div>
                             </th>
-                            <th class="py-3.5 px-3 text-xs font-bold uppercase tracking-wider w-36 text-center bg-emerald-950/60 border-r border-slate-700">
-                                <div class="flex items-center justify-center gap-1.5 text-emerald-300">
-                                    <i data-lucide="box" class="w-4 h-4"></i>
-                                    <span>Jumlah Bungkus</span>
-                                </div>
-                            </th>
-                            <th class="py-3.5 px-3 text-xs font-bold uppercase tracking-wider w-36 text-center bg-amber-950/60 border-r border-slate-700">
-                                <div class="flex items-center justify-center gap-1.5 text-amber-300">
-                                    <i data-lucide="layers" class="w-4 h-4"></i>
-                                    <span>Jumlah Bal</span>
-                                </div>
-                            </th>
-                            <th class="py-3.5 px-3 text-xs font-bold uppercase tracking-wider w-36 text-center bg-purple-950/60 border-r border-slate-700">
-                                <div class="flex items-center justify-center gap-1.5 text-purple-300">
-                                    <i data-lucide="package" class="w-4 h-4"></i>
-                                    <span>Jumlah Karton</span>
-                                </div>
-                            </th>
                             <th class="py-3.5 px-4 text-xs font-bold uppercase tracking-wider w-44 text-center bg-slate-800 border-r border-slate-700">
                                 <div class="flex items-center justify-center gap-1.5 text-amber-400">
                                     <i data-lucide="calculator" class="w-4 h-4"></i>
@@ -287,7 +221,7 @@
                                 <div>Rotama</div>
                                 <div id="header-price-rotama" class="text-[10px] font-mono-num text-indigo-300 font-semibold">Rp 8.100</div>
                             </th>
-                            <th colspan="5" class="py-1.5 px-3 text-center text-slate-400 font-normal normal-case">Rekap Satuan & Total Otomatis</th>
+                            <th colspan="2" class="py-1.5 px-3 text-center text-slate-400 font-normal normal-case">Total & Aksi</th>
                         </tr>
                     </thead>
                     <tbody id="sales-table-body" class="divide-y divide-slate-200 text-sm">
@@ -310,15 +244,6 @@
                             </td>
                             <td class="py-3 px-2 text-center font-mono-num text-xs sm:text-sm font-extrabold text-indigo-300 bg-indigo-950/40 border-r border-slate-700">
                                 <span id="footer-total-rotama">0</span> <span class="text-[10px] font-normal block text-indigo-200/80">Bks</span>
-                            </td>
-                            <td class="py-4 px-3 text-center font-mono-num text-sm sm:text-base font-extrabold text-emerald-400 bg-emerald-950/50 border-r border-slate-700">
-                                <span id="footer-total-bungkus">0</span> <span class="text-xs font-normal text-emerald-200">Bks</span>
-                            </td>
-                            <td class="py-4 px-3 text-center font-mono-num text-sm sm:text-base font-extrabold text-amber-400 bg-amber-950/50 border-r border-slate-700">
-                                <span id="footer-total-bal">0</span> <span class="text-xs font-normal text-amber-200">Bal</span>
-                            </td>
-                            <td class="py-4 px-3 text-center font-mono-num text-sm sm:text-base font-extrabold text-purple-400 bg-purple-950/50 border-r border-slate-700">
-                                <span id="footer-total-karton">0</span> <span class="text-xs font-normal text-purple-200">Ktn</span>
                             </td>
                             <td class="py-3 px-4 text-center font-mono-num bg-slate-800 border-r border-slate-700">
                                 <div class="text-sm sm:text-base font-extrabold text-white"><span id="footer-total-permintaan">0</span> <span class="text-xs font-normal text-slate-300">Item</span></div>
@@ -381,7 +306,7 @@
                     <span class="p-2 rounded-xl bg-amber-50 text-amber-600"><i data-lucide="shopping-cart" class="w-5 h-5"></i></span>
                 </div>
                 <div class="mt-3 text-3xl font-extrabold font-mono-num text-amber-600" id="dash-today-items">0</div>
-                <div class="mt-2 text-xs text-slate-500">Gabungan Bungkus, Bal & Karton</div>
+                <div class="mt-2 text-xs text-slate-500">Akumulasi total permintaan harian</div>
             </div>
 
             <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm">
@@ -402,6 +327,54 @@
                 <div class="mt-2 text-xs text-slate-300">
                     Total <strong id="dash-alltime-tx" class="text-amber-400">0</strong> catatan transaksi tersimpan
                 </div>
+            </div>
+        </div>
+
+        <!-- Ringkasan Total Bungkus, Total Bal, Total Karton & Total Permintaan di Dashboard -->
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+            <div class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200 shadow-sm">
+                <div class="flex items-center justify-between">
+                    <span class="text-xs sm:text-sm font-medium text-slate-500">Total Bungkus</span>
+                    <span class="p-2 rounded-lg bg-emerald-50 text-emerald-600"><i data-lucide="box" class="w-4 h-4"></i></span>
+                </div>
+                <div class="mt-2 flex items-baseline gap-1.5">
+                    <span id="quick-total-bungkus" class="text-xl sm:text-2xl font-extrabold font-mono-num text-emerald-600">0</span>
+                    <span class="text-xs text-slate-400">Bks</span>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200 shadow-sm">
+                <div class="flex items-center justify-between">
+                    <span class="text-xs sm:text-sm font-medium text-slate-500">Total Bal</span>
+                    <span class="p-2 rounded-lg bg-amber-50 text-amber-600"><i data-lucide="layers" class="w-4 h-4"></i></span>
+                </div>
+                <div class="mt-2 flex items-baseline gap-1.5">
+                    <span id="quick-total-bal" class="text-xl sm:text-2xl font-extrabold font-mono-num text-amber-600">0</span>
+                    <span class="text-xs text-slate-400">Bal</span>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200 shadow-sm">
+                <div class="flex items-center justify-between">
+                    <span class="text-xs sm:text-sm font-medium text-slate-500">Total Karton</span>
+                    <span class="p-2 rounded-lg bg-purple-50 text-purple-600"><i data-lucide="package" class="w-4 h-4"></i></span>
+                </div>
+                <div class="mt-2 flex items-baseline gap-1.5">
+                    <span id="quick-total-karton" class="text-xl sm:text-2xl font-extrabold font-mono-num text-purple-600">0</span>
+                    <span class="text-xs text-slate-400">Ktn</span>
+                </div>
+            </div>
+
+            <div class="bg-slate-900 text-white rounded-2xl p-4 sm:p-5 border border-slate-800 shadow-sm">
+                <div class="flex items-center justify-between">
+                    <span class="text-xs sm:text-sm font-medium text-slate-300">Total Permintaan</span>
+                    <span class="p-2 rounded-lg bg-amber-500/20 text-amber-400"><i data-lucide="coins" class="w-4 h-4"></i></span>
+                </div>
+                <div class="mt-2 flex items-baseline gap-2">
+                    <span id="quick-total-permintaan" class="text-xl sm:text-2xl font-extrabold font-mono-num text-amber-400">0</span>
+                    <span class="text-xs text-slate-400">Item</span>
+                </div>
+                <div id="quick-total-rupiah" class="text-xs font-mono-num text-emerald-400 font-semibold mt-0.5 truncate">Rp 0</div>
             </div>
         </div>
 
@@ -1173,25 +1146,29 @@
 
         function updateAllSummaries() {
             const totals = getDailyTotals();
+            const setText = (id, value) => {
+                const el = document.getElementById(id);
+                if (el) el.textContent = value;
+            };
 
-            document.getElementById('badge-active-stores').textContent = totals.activeStoresCount.toLocaleString('id-ID');
-            document.getElementById('quick-total-bungkus').textContent = totals.totalBungkus.toLocaleString('id-ID');
-            document.getElementById('quick-total-bal').textContent = totals.totalBal.toLocaleString('id-ID');
-            document.getElementById('quick-total-karton').textContent = totals.totalKarton.toLocaleString('id-ID');
-            document.getElementById('quick-total-permintaan').textContent = totals.totalItems.toLocaleString('id-ID');
-            document.getElementById('quick-total-rupiah').textContent = formatRupiah(totals.totalRupiah);
+            setText('badge-active-stores', totals.activeStoresCount.toLocaleString('id-ID'));
+            setText('quick-total-bungkus', totals.totalBungkus.toLocaleString('id-ID'));
+            setText('quick-total-bal', totals.totalBal.toLocaleString('id-ID'));
+            setText('quick-total-karton', totals.totalKarton.toLocaleString('id-ID'));
+            setText('quick-total-permintaan', totals.totalItems.toLocaleString('id-ID'));
+            setText('quick-total-rupiah', formatRupiah(totals.totalRupiah));
 
-            document.getElementById('footer-total-magnet-filter').textContent = totals.totalMagnetFilter.toLocaleString('id-ID');
-            document.getElementById('footer-total-magnet-mentol').textContent = totals.totalMagnetMentol.toLocaleString('id-ID');
-            document.getElementById('footer-total-amatoru').textContent = totals.totalAmatoru.toLocaleString('id-ID');
-            document.getElementById('footer-total-rotama').textContent = totals.totalRotama.toLocaleString('id-ID');
-            document.getElementById('footer-total-bungkus').textContent = totals.totalBungkus.toLocaleString('id-ID');
-            document.getElementById('footer-total-bal').textContent = totals.totalBal.toLocaleString('id-ID');
-            document.getElementById('footer-total-karton').textContent = totals.totalKarton.toLocaleString('id-ID');
-            document.getElementById('footer-total-permintaan').textContent = totals.totalItems.toLocaleString('id-ID');
-            document.getElementById('footer-total-rupiah').textContent = formatRupiah(totals.totalRupiah);
+            setText('footer-total-magnet-filter', totals.totalMagnetFilter.toLocaleString('id-ID'));
+            setText('footer-total-magnet-mentol', totals.totalMagnetMentol.toLocaleString('id-ID'));
+            setText('footer-total-amatoru', totals.totalAmatoru.toLocaleString('id-ID'));
+            setText('footer-total-rotama', totals.totalRotama.toLocaleString('id-ID'));
+            setText('footer-total-bungkus', totals.totalBungkus.toLocaleString('id-ID'));
+            setText('footer-total-bal', totals.totalBal.toLocaleString('id-ID'));
+            setText('footer-total-karton', totals.totalKarton.toLocaleString('id-ID'));
+            setText('footer-total-permintaan', totals.totalItems.toLocaleString('id-ID'));
+            setText('footer-total-rupiah', formatRupiah(totals.totalRupiah));
 
-            document.getElementById('total-count').textContent = stores.length.toLocaleString('id-ID');
+            setText('total-count', stores.length.toLocaleString('id-ID'));
         }
 
         function updateRowComputedCells(storeId) {
@@ -1266,7 +1243,7 @@
             if (filtered.length === 0) {
                 tbody.innerHTML = `
                     <tr>
-                        <td colspan="12" class="py-12 px-4 text-center text-slate-500 text-sm">
+                        <td colspan="9" class="py-12 px-4 text-center text-slate-500 text-sm">
                             Tidak ada toko yang sesuai dengan pencarian atau filter Anda.
                         </td>
                     </tr>
@@ -1324,24 +1301,6 @@
                             data-store-id="${store.id}" data-field="rotama"
                             oninput="handleQtyInput(this)" onkeydown="handleEnterNavigation(event, this)"
                             class="qty-input w-20 text-center font-mono-num font-bold text-xs sm:text-sm py-1.5 px-2 rounded-lg border border-indigo-200 bg-white focus:outline-none focus:ring-2 focus:ring-indigo-500">
-                    </td>
-                    <td class="py-2 px-2 text-center bg-emerald-50/25 border-r border-slate-100">
-                        <input type="number" min="0" inputmode="numeric" value="${valOrEmpty(q.bungkus)}" placeholder="0"
-                            data-store-id="${store.id}" data-field="bungkus"
-                            oninput="handleQtyInput(this)" onkeydown="handleEnterNavigation(event, this)"
-                            class="qty-input w-24 text-center font-mono-num font-bold text-xs sm:text-sm py-1.5 px-2 rounded-lg border border-emerald-200 bg-white focus:outline-none focus:ring-2 focus:ring-emerald-500">
-                    </td>
-                    <td class="py-2 px-2 text-center bg-amber-50/25 border-r border-slate-100">
-                        <input type="number" min="0" inputmode="numeric" value="${valOrEmpty(q.bal)}" placeholder="0"
-                            data-store-id="${store.id}" data-field="bal"
-                            oninput="handleQtyInput(this)" onkeydown="handleEnterNavigation(event, this)"
-                            class="qty-input w-24 text-center font-mono-num font-bold text-xs sm:text-sm py-1.5 px-2 rounded-lg border border-amber-200 bg-white focus:outline-none focus:ring-2 focus:ring-amber-500">
-                    </td>
-                    <td class="py-2 px-2 text-center bg-purple-50/25 border-r border-slate-100">
-                        <input type="number" min="0" inputmode="numeric" value="${valOrEmpty(q.karton)}" placeholder="0"
-                            data-store-id="${store.id}" data-field="karton"
-                            oninput="handleQtyInput(this)" onkeydown="handleEnterNavigation(event, this)"
-                            class="qty-input w-24 text-center font-mono-num font-bold text-xs sm:text-sm py-1.5 px-2 rounded-lg border border-purple-200 bg-white focus:outline-none focus:ring-2 focus:ring-purple-500">
                     </td>
                     <td class="py-2 px-3 text-center font-mono-num bg-slate-50/80 border-r border-slate-100">
                         <div class="text-xs sm:text-sm font-extrabold text-slate-900">
